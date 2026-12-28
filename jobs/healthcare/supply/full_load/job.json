@@ -1,0 +1,12 @@
+{
+ "name": "healthcare_supply_full_load",
+ "pattern": "full_load",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

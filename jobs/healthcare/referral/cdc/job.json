@@ -1,0 +1,12 @@
+{
+ "name": "healthcare_referral_cdc",
+ "pattern": "cdc",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

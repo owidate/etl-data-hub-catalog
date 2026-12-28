@@ -1,0 +1,12 @@
+{
+ "name": "logistics_delivery_scan_scd2",
+ "pattern": "scd2",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

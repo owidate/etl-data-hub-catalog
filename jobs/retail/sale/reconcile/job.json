@@ -1,0 +1,12 @@
+{
+ "name": "retail_sale_reconcile",
+ "pattern": "reconcile",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "energy_solar_output_scd1",
+ "pattern": "scd1",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

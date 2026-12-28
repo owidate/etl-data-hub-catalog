@@ -1,0 +1,12 @@
+{
+ "name": "mediation_interconnect_reconcile",
+ "pattern": "reconcile",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "hr_payroll_scd1",
+ "pattern": "scd1",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

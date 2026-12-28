@@ -1,0 +1,12 @@
+{
+ "name": "logistics_delivery_scan_aggregate",
+ "pattern": "aggregate",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

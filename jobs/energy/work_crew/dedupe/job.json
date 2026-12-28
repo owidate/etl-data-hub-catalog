@@ -1,0 +1,12 @@
+{
+ "name": "energy_work_crew_dedupe",
+ "pattern": "dedupe",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

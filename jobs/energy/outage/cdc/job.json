@@ -1,0 +1,12 @@
+{
+ "name": "energy_outage_cdc",
+ "pattern": "cdc",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

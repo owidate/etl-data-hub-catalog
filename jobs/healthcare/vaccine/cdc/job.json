@@ -1,0 +1,12 @@
+{
+ "name": "healthcare_vaccine_cdc",
+ "pattern": "cdc",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

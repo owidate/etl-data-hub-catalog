@@ -1,0 +1,12 @@
+{
+ "name": "healthcare_discharge_incremental",
+ "pattern": "incremental",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

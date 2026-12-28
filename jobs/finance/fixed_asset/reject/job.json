@@ -1,0 +1,12 @@
+{
+ "name": "finance_fixed_asset_reject",
+ "pattern": "reject",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

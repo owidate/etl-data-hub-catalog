@@ -1,0 +1,12 @@
+{
+ "name": "siebel_crm_order_scd1",
+ "pattern": "scd1",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

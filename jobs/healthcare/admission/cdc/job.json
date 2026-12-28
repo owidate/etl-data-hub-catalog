@@ -1,0 +1,12 @@
+{
+ "name": "healthcare_admission_cdc",
+ "pattern": "cdc",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

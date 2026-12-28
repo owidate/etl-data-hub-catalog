@@ -1,0 +1,12 @@
+{
+ "name": "energy_consumption_reconcile",
+ "pattern": "reconcile",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

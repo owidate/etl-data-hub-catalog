@@ -1,0 +1,12 @@
+{
+ "name": "manufacturing_scrap_aggregate",
+ "pattern": "aggregate",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

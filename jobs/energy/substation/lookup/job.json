@@ -1,0 +1,12 @@
+{
+ "name": "energy_substation_lookup",
+ "pattern": "lookup",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

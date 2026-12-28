@@ -1,0 +1,12 @@
+{
+ "name": "energy_consumption_dedupe",
+ "pattern": "dedupe",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

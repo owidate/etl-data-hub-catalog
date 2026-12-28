@@ -1,0 +1,12 @@
+{
+ "name": "billing_tax_line_cdc",
+ "pattern": "cdc",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

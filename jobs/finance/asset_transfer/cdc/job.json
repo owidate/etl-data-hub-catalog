@@ -1,0 +1,12 @@
+{
+ "name": "finance_asset_transfer_cdc",
+ "pattern": "cdc",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

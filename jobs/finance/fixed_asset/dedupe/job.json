@@ -1,0 +1,12 @@
+{
+ "name": "finance_fixed_asset_dedupe",
+ "pattern": "dedupe",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

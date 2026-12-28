@@ -1,0 +1,12 @@
+{
+ "name": "billing_credit_note_reconcile",
+ "pattern": "reconcile",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

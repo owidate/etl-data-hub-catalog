@@ -1,0 +1,12 @@
+{
+ "name": "retail_sale_aggregate",
+ "pattern": "aggregate",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

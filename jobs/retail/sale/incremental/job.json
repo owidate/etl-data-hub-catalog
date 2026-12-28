@@ -1,0 +1,12 @@
+{
+ "name": "retail_sale_incremental",
+ "pattern": "incremental",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

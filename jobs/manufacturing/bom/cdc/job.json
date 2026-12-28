@@ -1,0 +1,12 @@
+{
+ "name": "manufacturing_bom_cdc",
+ "pattern": "cdc",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

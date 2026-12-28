@@ -1,0 +1,12 @@
+{
+ "name": "finance_asset_transfer_lookup",
+ "pattern": "lookup",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

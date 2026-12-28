@@ -1,0 +1,12 @@
+{
+ "name": "energy_solar_output_reconcile",
+ "pattern": "reconcile",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

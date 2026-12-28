@@ -1,0 +1,12 @@
+{
+ "name": "healthcare_referral_aggregate",
+ "pattern": "aggregate",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

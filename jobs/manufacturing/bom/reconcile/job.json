@@ -1,0 +1,12 @@
+{
+ "name": "manufacturing_bom_reconcile",
+ "pattern": "reconcile",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

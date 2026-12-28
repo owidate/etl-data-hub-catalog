@@ -1,0 +1,12 @@
+{
+ "name": "mediation_roaming_reject",
+ "pattern": "reject",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

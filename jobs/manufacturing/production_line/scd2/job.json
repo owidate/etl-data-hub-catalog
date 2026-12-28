@@ -1,0 +1,12 @@
+{
+ "name": "manufacturing_production_line_scd2",
+ "pattern": "scd2",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

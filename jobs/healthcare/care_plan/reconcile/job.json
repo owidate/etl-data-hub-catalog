@@ -1,0 +1,12 @@
+{
+ "name": "healthcare_care_plan_reconcile",
+ "pattern": "reconcile",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

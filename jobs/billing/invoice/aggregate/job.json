@@ -1,0 +1,12 @@
+{
+ "name": "billing_invoice_aggregate",
+ "pattern": "aggregate",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

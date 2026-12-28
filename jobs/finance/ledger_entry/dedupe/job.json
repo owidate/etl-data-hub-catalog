@@ -1,0 +1,12 @@
+{
+ "name": "finance_ledger_entry_dedupe",
+ "pattern": "dedupe",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "mediation_voice_cdr_lookup",
+ "pattern": "lookup",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "retail_return_item_scd2",
+ "pattern": "scd2",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

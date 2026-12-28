@@ -1,0 +1,12 @@
+{
+ "name": "finance_expense_claim_full_load",
+ "pattern": "full_load",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

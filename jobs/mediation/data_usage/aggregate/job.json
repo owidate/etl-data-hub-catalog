@@ -1,0 +1,12 @@
+{
+ "name": "mediation_data_usage_aggregate",
+ "pattern": "aggregate",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

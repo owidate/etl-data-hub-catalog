@@ -1,0 +1,12 @@
+{
+ "name": "manufacturing_quality_check_incremental",
+ "pattern": "incremental",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

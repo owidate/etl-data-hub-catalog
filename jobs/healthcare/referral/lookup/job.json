@@ -1,0 +1,12 @@
+{
+ "name": "healthcare_referral_lookup",
+ "pattern": "lookup",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

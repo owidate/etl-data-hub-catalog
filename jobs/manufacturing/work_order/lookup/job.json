@@ -1,0 +1,12 @@
+{
+ "name": "manufacturing_work_order_lookup",
+ "pattern": "lookup",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "mediation_session_event_incremental",
+ "pattern": "incremental",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

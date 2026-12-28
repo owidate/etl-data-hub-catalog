@@ -1,0 +1,12 @@
+{
+ "name": "healthcare_bed_status_aggregate",
+ "pattern": "aggregate",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

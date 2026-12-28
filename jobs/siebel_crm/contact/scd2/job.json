@@ -1,0 +1,12 @@
+{
+ "name": "siebel_crm_contact_scd2",
+ "pattern": "scd2",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "siebel_crm_activity_reject",
+ "pattern": "reject",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

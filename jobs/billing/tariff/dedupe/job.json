@@ -1,0 +1,12 @@
+{
+ "name": "billing_tariff_dedupe",
+ "pattern": "dedupe",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}

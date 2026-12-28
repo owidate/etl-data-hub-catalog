@@ -1,0 +1,12 @@
+{
+ "name": "mediation_voice_cdr_cdc",
+ "pattern": "cdc",
+ "key": "id",
+ "columns": [
+  "id",
+  "date",
+  "amount",
+  "region",
+  "op"
+ ]
+}
